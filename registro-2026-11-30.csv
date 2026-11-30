@@ -796,3 +796,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-11-30 15:45:51;error;No encontré en pantalla el botón Agendar cita;2026-11-30T20:45:51Z;2026-11-30_154551.png
 2026-11-30 15:47:52;error;page.waitForTimeout: Target page, context or browser has been closed;2026-11-30T20:47:52Z;2026-11-30_154752.png
 2026-11-30 15:48:56;error;No encontré en pantalla el botón Agendar cita;2026-11-30T20:48:56Z;2026-11-30_154856.png
+2026-11-30 15:51:25;error;No encontré en pantalla el botón Persona Natural;2026-11-30T20:51:25Z;2026-11-30_155125.png
+2026-11-30 15:52:54;error;page.waitForTimeout: Target page, context or browser has been closed;2026-11-30T20:52:54Z;2026-11-30_155254.png
