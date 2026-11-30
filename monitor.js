@@ -340,7 +340,11 @@ async function consultar(page, manual, vuelta) {
         // Si una consulta falla, se anota y se sigue con la próxima (no se cae la tanda).
         fallas++;
         anotar("Error: " + e.message);
-        if (manual || Date.now() - ultimoRegistro > 55000) registrar("error", e.message, false);
+        if (manual || Date.now() - ultimoRegistro > 55000) {
+          // Se guarda una captura de lo que vio el bot, para poder revisar por qué falló.
+          const capturaError = registrar("error", e.message, true);
+          await page.screenshot({ path: "capturas_tanda/" + capturaError, fullPage: true }).catch(() => {});
+        }
         if (manual) throw e;
         if (fallas >= 3) throw e;
       }
