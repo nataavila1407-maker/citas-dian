@@ -837,3 +837,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-11-30 16:50:16;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-11-30T21:50:16Z;
 2026-11-30 16:51:39;error;No encontré en pantalla el botón Agendar cita;2026-11-30T21:51:39Z;2026-11-30_165139.png
 2026-11-30 16:53:40;error;page.waitForTimeout: Target page, context or browser has been closed;2026-11-30T21:53:40Z;2026-11-30_165340.png
+2026-11-30 16:54:44;error;No encontré en pantalla el botón Agendar cita;2026-11-30T21:54:44Z;2026-11-30_165444.png
+2026-11-30 16:55:44;error;No encontré en pantalla el botón Agendar cita;2026-11-30T21:55:44Z;2026-11-30_165544.png
