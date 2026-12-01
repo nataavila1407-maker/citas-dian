@@ -777,3 +777,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-01 15:24:13;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-01T20:24:13Z;
 2026-12-01 15:25:30;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-01T20:25:30Z;2026-12-01_152530.png
 2026-12-01 15:27:44;no_reconocido;No salió el mensaje de sin citas ni la lista de trámites;2026-12-01T20:27:44Z;2026-12-01_152744.png
+2026-12-01 15:29:17;error;No encontré en pantalla el botón Persona Natural;2026-12-01T20:29:17Z;2026-12-01_152917.png
+2026-12-01 15:30:44;error;No encontré en pantalla el botón Persona Natural;2026-12-01T20:30:44Z;2026-12-01_153044.png
