@@ -710,3 +710,4 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-01 13:39:27;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-01T18:39:27Z;
 2026-12-01 13:40:24;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-01T18:40:24Z;2026-12-01_134024.png
 2026-12-01 13:43:01;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-01T18:43:01Z;
+2026-12-01 13:45:41;error;No encontré en pantalla el botón Videoatención;2026-12-01T18:45:41Z;2026-12-01_134541.png
