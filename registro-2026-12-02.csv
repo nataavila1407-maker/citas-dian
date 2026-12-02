@@ -777,3 +777,4 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-02 15:12:28;hay_citas;Trámites ofrecidos: “Cali - Solicitud de devolución y/o compensación Vehículos eléctricos o Híbridos persona natural” | Aviso: ntfy ok, Telegram 1 ok, Telegram 2 ok;2026-12-02T20:12:28Z;2026-12-02_151228.png
 2026-12-02 15:13:55;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-02T20:13:55Z;2026-12-02_151355.png
 2026-12-02 15:16:04;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-02T20:16:04Z;
+2026-12-02 15:19:55;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-02T20:19:55Z;
