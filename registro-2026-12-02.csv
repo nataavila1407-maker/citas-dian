@@ -770,3 +770,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-02 15:03:13;hay_citas;Trámites ofrecidos: Bucaramanga “Solicitud de devolución y/o compensación persona natural”., Cali “Solicitud de devolución y/o compensación persona natural”. | Aviso: ntfy ok, Telegram 1 ok, Telegram 2 ok;2026-12-02T20:03:13Z;2026-12-02_150313.png
 2026-12-02 15:03:50;hay_citas;Trámites ofrecidos: Cali “Solicitud de devolución y/o compensación persona natural”. | Aviso: ya avisado;2026-12-02T20:03:50Z;
 2026-12-02 15:04:54;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-02T20:04:54Z;
+2026-12-02 15:06:37;error;No encontré en pantalla el botón Agendar cita;2026-12-02T20:06:37Z;2026-12-02_150637.png
+2026-12-02 15:07:55;hay_citas;Trámites ofrecidos: “Cali - Solicitud de devolución y/o compensación Vehículos eléctricos o Híbridos persona natural”, Cali “Solicitud de devolución y/o compensación persona natural”. | Aviso: ntfy ok, Telegram 1 ok, Telegram 2 ok;2026-12-02T20:07:55Z;2026-12-02_150755.png
