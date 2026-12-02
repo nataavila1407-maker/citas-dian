@@ -554,3 +554,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-02 10:12:13;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-02T15:12:13Z;
 2026-12-02 10:13:55;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-02T15:13:55Z;2026-12-02_101355.png
 2026-12-02 10:16:58;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-02T15:16:58Z;
+2026-12-02 10:19:35;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-02T15:19:35Z;
+2026-12-02 10:20:47;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-02T15:20:47Z;2026-12-02_102047.png
