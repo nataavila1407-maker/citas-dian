@@ -758,3 +758,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-02 14:53:45;error;No encontré en pantalla el botón Agendar cita;2026-12-02T19:53:45Z;2026-12-02_145345.png
 2026-12-02 14:55:07;error;No encontré en pantalla el botón Agendar cita;2026-12-02T19:55:07Z;2026-12-02_145507.png
 2026-12-02 14:56:07;error;page.goto: Timeout 60000ms exceeded. Call log: - navigating to https://agendamiento.dian.gov.co/ , waiting until domcontentloaded;2026-12-02T19:56:07Z;2026-12-02_145607.png
+2026-12-02 14:57:34;error;No encontré en pantalla el botón Agendar cita;2026-12-02T19:57:34Z;2026-12-02_145734.png
+2026-12-02 14:58:56;error;No encontré en pantalla el botón Agendar cita;2026-12-02T19:58:56Z;2026-12-02_145856.png
