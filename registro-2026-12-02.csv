@@ -448,3 +448,4 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-02 07:57:12;error;No encontré en pantalla el botón Agendar cita;2026-12-02T12:57:12Z;2026-12-02_075712.png
 2026-12-02 07:59:46;no_reconocido;No salió el mensaje de sin citas ni la lista de trámites;2026-12-02T12:59:46Z;2026-12-02_075946.png
 2026-12-02 08:00:14;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-02T13:00:14Z;
+2026-12-02 08:01:14;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-02T13:01:14Z;
