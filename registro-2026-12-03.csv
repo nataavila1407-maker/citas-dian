@@ -784,3 +784,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-03 14:57:33;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-03T19:57:33Z;2026-12-03_145733.png
 2026-12-03 14:59:02;error;No encontré en pantalla el botón Agendar cita;2026-12-03T19:59:02Z;2026-12-03_145902.png
 2026-12-03 15:00:27;hay_citas;Trámites ofrecidos: Bogotá Solicitud de devolución y/o compensación persona natural . | Aviso: ya avisado;2026-12-03T20:00:27Z;
+2026-12-03 15:01:12;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-03T20:01:12Z;
+2026-12-03 15:02:19;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-03T20:02:19Z;
