@@ -811,3 +811,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-03 15:38:35;error;No encontré en pantalla el botón Agendar cita;2026-12-03T20:38:35Z;2026-12-03_153835.png
 2026-12-03 15:40:00;error;No encontré en pantalla el botón Agendar cita;2026-12-03T20:40:00Z;2026-12-03_154000.png
 2026-12-03 15:41:38;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-03T20:41:38Z;2026-12-03_154138.png
+2026-12-03 15:42:44;error;No encontré en pantalla el botón Agendar cita;2026-12-03T20:42:44Z;2026-12-03_154244.png
+2026-12-03 15:43:46;error;No encontré en pantalla el botón Agendar cita;2026-12-03T20:43:46Z;2026-12-03_154346.png
