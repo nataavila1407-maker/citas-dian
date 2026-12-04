@@ -737,3 +737,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-04 13:17:02;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-04T18:17:02Z;2026-12-04_131702.png
 2026-12-04 13:19:23;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-04T18:19:23Z;
 2026-12-04 13:22:54;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-04T18:22:54Z;
+2026-12-04 13:24:10;error;No encontré en pantalla el botón Agendar cita;2026-12-04T18:24:10Z;2026-12-04_132410.png
+2026-12-04 13:25:51;error;No encontré en pantalla el botón Persona Natural;2026-12-04T18:25:51Z;2026-12-04_132551.png
