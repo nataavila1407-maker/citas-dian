@@ -765,3 +765,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-04 13:55:21;error;No encontré en pantalla el botón Agendar cita;2026-12-04T18:55:21Z;2026-12-04_135521.png
 2026-12-04 13:57:20;error;No encontré en pantalla el botón Agendar cita;2026-12-04T18:57:20Z;2026-12-04_135720.png
 2026-12-04 13:58:25;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-04T18:58:25Z;2026-12-04_135825.png
+2026-12-04 14:00:00;error;No encontré en pantalla el botón Agendar cita;2026-12-04T19:00:00Z;2026-12-04_140000.png
+2026-12-04 14:00:30;hay_citas;Trámites ofrecidos: Bucaramanga “Solicitud de devolución y/o compensación persona natural”., Cali “Solicitud de devolución y/o compensación persona natural”. | Aviso: ntfy ok, Telegram 1 ok, Telegram 2 ok;2026-12-04T19:00:30Z;2026-12-04_140030.png
