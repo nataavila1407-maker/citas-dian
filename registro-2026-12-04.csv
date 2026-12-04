@@ -598,3 +598,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-04 10:12:21;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-04T15:12:21Z;
 2026-12-04 10:13:27;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-04T15:13:27Z;2026-12-04_101327.png
 2026-12-04 10:15:58;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-04T15:15:58Z;
+2026-12-04 10:17:30;error;No encontré en pantalla el botón Agendar cita;2026-12-04T15:17:30Z;2026-12-04_101730.png
+2026-12-04 10:19:34;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-04T15:19:34Z;2026-12-04_101934.png
