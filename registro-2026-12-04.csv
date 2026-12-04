@@ -927,3 +927,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-04 17:46:10;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-04T22:46:10Z;
 2026-12-04 17:49:00;error;No encontré en pantalla el botón Agendar cita;2026-12-04T22:49:00Z;2026-12-04_174900.png
 2026-12-04 17:51:00;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-04T22:51:00Z;2026-12-04_175100.png
+2026-12-04 17:52:42;error;No encontré en pantalla el botón Persona Natural;2026-12-04T22:52:42Z;2026-12-04_175242.png
+2026-12-04 17:54:04;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-04T22:54:04Z;2026-12-04_175404.png
