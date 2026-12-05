@@ -883,3 +883,5 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-05 16:22:44;error;No encontré en pantalla el botón Agendar cita;2026-12-05T21:22:44Z;2026-12-05_162244.png
 2026-12-05 16:23:54;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-05T21:23:54Z;
 2026-12-05 16:25:00;error;equestStorageAccess: Permission denied. , source: https://www.google.com/recaptcha/api2/bframe?hl=es-419&v=DqDoLJqJmjhqr0vRwNZ2MCHA&k=6Lddf4UqAAAAAECc-yjsDQaGvH_9KbmSpjNCm_J6&bft=0dAFcWeA78IWKIlYYET4gLRvuMkK6M0mV3rgjZcqzY1Hw-diLkzU5WurCvQcS6dWAVhya10uqBmowrXrJdfaP0re2hQl3hk81kQA (0) [pid=15963] <gracefully close start> [pid=15963] <forcefully close> [pid=15963] <kill> [pid=15963] <will force kill>;2026-12-05T21:25:00Z;2026-12-05_162500.png
+2026-12-05 16:25:54;error;No encontré en pantalla el botón Agendar cita;2026-12-05T21:25:54Z;2026-12-05_162554.png
+2026-12-05 16:26:51;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-05T21:26:51Z;
