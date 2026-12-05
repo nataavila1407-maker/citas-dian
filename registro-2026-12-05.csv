@@ -901,3 +901,4 @@ fecha_hora_colombia;estado;detalle;fecha_utc;captura
 2026-12-05 16:51:40;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-05T21:51:40Z;
 2026-12-05 16:52:47;error;page.waitForTimeout: Target page, context or browser has been closed;2026-12-05T21:52:47Z;2026-12-05_165247.png
 2026-12-05 16:55:24;no_reconocido;No salió el mensaje de sin citas ni la lista de trámites;2026-12-05T21:55:24Z;2026-12-05_165524.png
+2026-12-05 16:58:15;sin_citas;No se encontraron especialidades relacionadas según los filtros seleccionados.;2026-12-05T21:58:15Z;
